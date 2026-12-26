@@ -1,0 +1,25 @@
+
+[
+  {
+    "question": "What documents can customers submit to prove their address?",
+    "expected_keywords": [
+      "electricity bills",
+      "water bills",
+      "bank statements"
+    ],
+    "expected_page": 2
+  },
+  {
+    "question": "What should be done before processing an address update?",
+    "expected_keywords": [
+      "verify",
+      "proof of address"
+    ],
+    "expected_page": 1
+  },
+  {
+    "question": "What is the interest rate for personal loans?",
+    "expected_keywords": [],
+    "expected_page": null
+  }
+]

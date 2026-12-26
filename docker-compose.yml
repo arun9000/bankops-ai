@@ -1,0 +1,16 @@
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    container_name: bankops-postgres
+    environment:
+      POSTGRES_DB: bankops
+      POSTGRES_USER: bankops_user
+      POSTGRES_PASSWORD: bankops_local_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

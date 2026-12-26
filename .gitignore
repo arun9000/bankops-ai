@@ -1,10 +1,14 @@
 .venv/
+venv/
 __pycache__/
 *.py[cod]
 .env
 .env.*
 !.env.example
+.streamlit/secrets.toml
+data/raw/
+*.pdf
+*.log
 .pytest_cache/
-.ruff_cache/
-data/raw/*
-data/processed/*
+
+.vscode/
